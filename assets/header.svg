@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="armaan. — computer vision engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06201b" /><stop offset=".45" stop-color="#081413" /><stop offset="1" stop-color="#0a0e17" />
+    </linearGradient>
+    <radialGradient id="glow" cx=".62" cy=".55" r=".45"><stop offset="0" stop-color="#3df5c4" stop-opacity=".16" /><stop offset="1" stop-color="#3df5c4" stop-opacity="0" /></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3df5c4" stroke-opacity=".05" /></pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" fill-opacity=".18" /></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2" /></filter>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .w1 { animation: drift 9s ease-in-out infinite alternate; }
+      .w2 { animation: drift 12s ease-in-out infinite alternate-reverse; }
+      .w3 { animation: drift 15s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translateX(-60px) translateY(4px); } to { transform: translateX(60px) translateY(-6px); } }
+      .lock { animation: lock 3.2s ease-in-out infinite; }
+      @keyframes lock { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+      .tag { animation: tag 3.2s steps(1) infinite; }
+      @keyframes tag { 0%, 8% { opacity: 0; } 9%, 100% { opacity: 1; } }
+      .blink { animation: blink 1.6s ease-in-out infinite; }
+      @keyframes blink { 50% { opacity: .25; } }
+      .rec { animation: rec 1s steps(1) infinite; }
+      @keyframes rec { 50% { opacity: 0; } }
+      .dot { animation: dot 2.4s ease-in-out infinite; }
+      @keyframes dot { 50% { opacity: .55; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" rx="22" fill="url(#bg)" />
+  <rect width="1200" height="380" rx="22" fill="url(#grid)" />
+  <rect width="1200" height="380" rx="22" fill="url(#glow)" />
+
+  <!-- XMB-style ribbon of light -->
+  <g fill="none" stroke-linecap="round">
+    <path class="w1" d="M-80 250 C 140 190, 320 300, 560 238 S 960 170, 1280 228" stroke="#3df5c4" stroke-opacity=".75" stroke-width="1.6" />
+    <path class="w1" d="M-80 250 C 140 190, 320 300, 560 238 S 960 170, 1280 228" stroke="#3df5c4" stroke-opacity=".35" stroke-width="8" filter="url(#soft)" />
+    <path class="w2" d="M-80 266 C 180 214, 360 312, 600 256 S 980 196, 1280 246" stroke="#9ffbe2" stroke-opacity=".32" stroke-width="1" />
+    <path class="w3" d="M-80 232 C 160 262, 380 196, 620 230 S 1000 268, 1280 210" stroke="#eef1f5" stroke-opacity=".18" stroke-width="1" />
+    <path class="w2" d="M-80 284 C 200 240, 420 300, 660 274 S 1020 226, 1280 262" stroke="#3df5c4" stroke-opacity=".16" stroke-width="1" />
+  </g>
+
+  <!-- status bar, like the console -->
+  <g class="mono" font-size="13" fill="#eef1f5" fill-opacity=".72">
+    <text x="44" y="50" letter-spacing="2.2">PLAYER ONE ✦</text>
+    <circle class="rec" cx="1003" cy="45" r="4.5" fill="#ff5d4a" />
+    <text x="1016" y="50" letter-spacing="1.6">TRACKING</text>
+    <rect x="1112" y="38" width="38" height="16" rx="3" fill="none" stroke="#eef1f5" stroke-opacity=".7" stroke-width="1.4" />
+    <rect x="1115" y="41" width="32" height="10" rx="1.5" fill="#3df5c4" fill-opacity=".85" />
+  </g>
+
+  <!-- the name, with a tracker locking onto it -->
+  <text x="44" y="200" class="sans" font-size="112" font-weight="800" letter-spacing="-5" fill="#eef1f5">armaan<tspan fill="#3df5c4" class="dot">.</tspan></text>
+  <g class="lock" fill="none" stroke="#3df5c4" stroke-width="2.4">
+    <path d="M28 124 v-22 h22 M452 102 h22 v22 M474 192 v22 h-22 M50 214 h-22 v-22" />
+  </g>
+  <g class="tag">
+    <rect x="26" y="78" width="168" height="22" fill="#3df5c4" />
+    <text x="34" y="94" class="mono" font-size="12.5" font-weight="700" fill="#0a0e17" letter-spacing=".6">#01 ARMAAN · 0.99</text>
+  </g>
+
+  <text x="46" y="268" class="sans" font-size="23" fill="#eef1f5" fill-opacity=".9">I teach machines to <tspan font-style="italic" fill="#3df5c4">see</tspan>, then ship everything around it.</text>
+  <text x="46" y="302" class="mono" font-size="14" fill="#eef1f5" fill-opacity=".55" letter-spacing="1.4">7× HACKATHON WINNER · CS (AI/ML) @ SRM · CV INTERN @ VALEO · CHENNAI</text>
+
+  <!-- press start -->
+  <g class="blink mono" font-size="13" fill="#eef1f5" fill-opacity=".75" letter-spacing="2.4">
+    <g transform="translate(908 340)"><path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#8fb8ff" stroke-width="2.2" /></g>
+    <text x="924" y="345">PRESS TO START</text>
+  </g>
+
+  <rect width="1200" height="380" rx="22" fill="url(#scan)" />
+  <rect x=".75" y=".75" width="1198.5" height="378.5" rx="21.5" fill="none" stroke="#3df5c4" stroke-opacity=".22" stroke-width="1.5" />
+</svg>
