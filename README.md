@@ -10,13 +10,13 @@
 </p>
 
 ```text
- ┌─ PROFILE ──────────────────────────────────────────────────────────────┐
- │  ▸ player .......... Armaan Patel                                       │
- │  ▸ class ........... Computer Vision Engineer · CS (AI/ML) @ SRM '28    │
- │  ▸ current quest ... CV intern @ Valeo India (ADAS & perception)        │
- │  ▸ special move .... take a model from notebook → shipped product       │
- │  ▸ save point ...... Chennai, IN                                        │
- └─────────────────────────────────────────────────────────────────────────┘
+ ┌─ PROFILE ─────────────────────────────
+ │  ▸ player .......... Armaan Patel
+ │  ▸ class ........... Computer Vision Engineer · CS (AI/ML) @ SRM '28
+ │  ▸ current quest ... CV intern @ Valeo India (ADAS & perception)
+ │  ▸ special move .... take a model from notebook → shipped product
+ │  ▸ save point ...... Chennai, IN
+ └─────────────────────────────────────── ▸ save loaded
 ```
 
 ### ◉ Game &nbsp;<sub><sup>`projects, one disc each`</sup></sub>
@@ -64,10 +64,7 @@
 
 ### ◉ Save data
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Armaan1005&show_icons=true&hide_border=true&bg_color=0a0e17&title_color=3df5c4&text_color=eef1f5&icon_color=3df5c4&ring_color=3df5c4&custom_title=save%20data" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaan1005&layout=compact&hide_border=true&bg_color=0a0e17&title_color=3df5c4&text_color=eef1f5&custom_title=most%20played" alt="Top languages" />
-</p>
+<img src="assets/stats.svg" alt="Save data: repositories, contributions, stars and most-used languages" width="100%" />
 
 ---
 
